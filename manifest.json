@@ -1,0 +1,10 @@
+{
+  "Name": "Christmas Wonderland",
+  "Author": "Heidi Seckman",
+  "Version": "1.0.0",
+  "Description": "Global winter snowfall, starry Christmas nights, holiday sweaters, sky lights, and Santa's sleigh.",
+  "UniqueID": "HeidiSeckman.ChristmasWonderland",
+  "EntryDll": "ChristmasWonderlandSDV.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
