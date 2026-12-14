@@ -17,6 +17,9 @@
   "entrypoints": {
     "main": [
       "christmaswonderland.ChristmasWonderland"
+    ],
+    "client": [
+      "christmaswonderland.ChristmasWonderlandClient"
     ]
   },
   "depends": {
